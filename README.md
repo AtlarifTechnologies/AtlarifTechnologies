@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Atlas Reef Game Studio — independent mobile games" width="100%">
+  <img src="assets/banner.png" alt="ATLARIF Technologies — games, software, applications, AI and digital solutions" width="100%">
 </p>
 
-<h3 align="center">Original mobile games about travel, discovery and the joy of a good puzzle.</h3>
+<h3 align="center">We design and build digital products: video games, applications, software, AI and data solutions.</h3>
 
 <p align="center">
   <a href="https://atlaspuzzlestudio.github.io/"><b>Website</b></a> ·
@@ -13,15 +13,25 @@
 
 ---
 
-## 🧭 The studio
+## 🧭 About us
 
-**Atlas Reef Game Studio** is an independent studio making original games for phones and tablets. Every character, level, picture and melody is created in-house. We design for every player: fair difficulty, respectful monetization and full support for **English, French and Arabic**, with more languages to come.
+**ATLARIF Technologies** is a multidisciplinary technology company. We create original products and deliver digital projects with three commitments: **quality first**, **privacy and security by design**, and **built for the world** (English, French and Arabic from day one).
 
-| Original by design | Made for every player | Built to travel |
-|:--|:--|:--|
-| No borrowed worlds: our art and music are our own. | Fair puzzles, optional ads, accessible and right-to-left ready. | Games that celebrate places and cultures, city by city. |
+## 🛠️ What we do
 
-## 🎮 Our games
+| Area | Focus |
+|:--|:--|
+| 🎮 **Gaming** | Original mobile games, from concept and art to live operations |
+| 💻 **Software & SaaS** | Custom software and cloud platforms built to scale |
+| 📱 **Mobile & web apps** | Fast, accessible, multilingual Android, iOS and web applications |
+| 🤖 **AI & automation** | Practical artificial intelligence and automation |
+| 🌐 **Websites** | Fast, secure, search-friendly and right-to-left ready |
+| 📊 **Data & digital solutions** | Data processing, dashboards, digital transformation |
+| 🏛️ **Businesses & public sector** | IT projects for companies and public administrations |
+
+## 🚀 Projects
+
+### 🎮 Gaming
 
 <table>
 <tr>
@@ -29,11 +39,11 @@
 <td valign="top">
 
 ### Slidora: Arrow World Tour
-*A relaxing and clever arrow puzzle across the world.*
+*Our first video game — a relaxing and clever arrow puzzle across the world.*
 
 Help the little travelers find their way home: slide them off the board in the right order, from Paris to Marrakech, Tokyo and beyond. **1,000+ levels**, cities with their own rules, daily puzzles and events, **13 languages**.
 
-`Puzzle` `Android` `Coming soon to Google Play`
+`Video game` `Android` `Coming soon to Google Play`
 
 </td>
 </tr>
@@ -41,14 +51,12 @@ Help the little travelers find their way home: slide them off the board in the r
 
 <p align="center"><img src="assets/slidora-showcase.jpg" alt="Slidora screenshots" width="100%"></p>
 
-## 🌍 What's next
+### 💻 Software · 📱 Apps · 🤖 AI
 
-- 🚀 Slidora launch on Google Play
-- 🗺️ New cities and languages for Slidora
-- ✨ Our next title is in early design
+New products are in preparation — follow us to hear about them first.
 
 ## 📫 Contact
 
-Player support: **atlaspuzzlestudio@gmail.com** — please never send passwords or payment details.
+**atlaspuzzlestudio@gmail.com** — please never send passwords or payment details.
 
-<sub>© 2026 Atlas Reef Game Studio. The source code of our games is private. Images on this page are original works of the studio.</sub>
+<sub>© 2026 ATLARIF Technologies. The source code of our products is private. Images on this page are original works.</sub>
