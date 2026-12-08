@@ -5,10 +5,10 @@
 <h3 align="center">We design and build digital products: video games, applications, software, AI and data solutions.</h3>
 
 <p align="center">
-  <a href="https://atlaspuzzlestudio.github.io/"><b>Website</b></a> ·
-  <a href="https://atlaspuzzlestudio.github.io/#games"><b>Slidora</b></a> ·
-  <a href="https://atlaspuzzlestudio.github.io/support.html"><b>Support</b></a> ·
-  <a href="https://atlaspuzzlestudio.github.io/privacy.html"><b>Privacy</b></a>
+  <a href="https://atlariftechnologies.github.io/"><b>Website</b></a> ·
+  <a href="https://atlariftechnologies.github.io/#games"><b>Slidora</b></a> ·
+  <a href="https://atlariftechnologies.github.io/support.html"><b>Support</b></a> ·
+  <a href="https://atlariftechnologies.github.io/privacy.html"><b>Privacy</b></a>
 </p>
 
 ---
